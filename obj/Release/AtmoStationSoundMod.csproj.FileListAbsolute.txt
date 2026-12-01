@@ -1,0 +1,8 @@
+D:\Games\Электрички\AtmoStationSoundMod\obj\Release\AtmoStationSoundMod.csproj.AssemblyReference.cache
+D:\Games\Электрички\AtmoStationSoundMod\obj\Release\AtmoStationSoundMod.GeneratedMSBuildEditorConfig.editorconfig
+D:\Games\Электрички\AtmoStationSoundMod\obj\Release\AtmoStationSoundMod.AssemblyInfoInputs.cache
+D:\Games\Электрички\AtmoStationSoundMod\obj\Release\AtmoStationSoundMod.AssemblyInfo.cs
+D:\Games\Электрички\AtmoStationSoundMod\obj\Release\AtmoStationSoundMod.csproj.CoreCompileInputs.cache
+D:\Games\Электрички\AtmoStationSoundMod\bin\Release\AtmoStationSoundMod.deps.json
+D:\Games\Электрички\AtmoStationSoundMod\bin\Release\AtmoStationSoundMod.dll
+D:\Games\Электрички\AtmoStationSoundMod\obj\Release\AtmoStationSoundMod.dll
